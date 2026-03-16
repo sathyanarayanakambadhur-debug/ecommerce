@@ -1,0 +1,64 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+
+}
+
+.parentdiv{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: blueviolet;
+}
+
+.center ul li{
+    display: inline-flex;
+    margin: 20px;
+}
+
+
+.middle input{
+    height: 30px;
+    width:300px;
+}
+
+.right button{
+    margin-left: 10px;
+    background-color: blueviolet;
+    border-width: 1px;
+    border-color: red;
+    height: 30px;
+    width: 70px;
+}
+
+.BannerSection{
+    margin-top: 10px;
+}
+
+.Menscollection{
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-between;
+    
+}
+.Menscollection img{
+    height: 300px;
+    
+}
+
+.Ladiescollection{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+
+}
+
+.Ladiescollection img{
+    height: 300px;
+    
+}
+
+.heading{
+    text-align: center;
+}
